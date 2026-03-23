@@ -1,0 +1,15 @@
+
+Currently Loaded Modules:
+  1) craype-x86-trento               11) cray-dsmml/0.3.0
+  2) libfabric/1.22.0                12) PrgEnv-amd/8.6.0
+  3) craype-network-ofi              13) amd/6.4.1
+  4) perftools-base/24.11.0          14) cray-mpich/8.1.31
+  5) xpmem/2.11.3-1.3_gdbda01a1eb3d  15) cray-fftw/3.3.10.9
+  6) cray-pmi/6.1.15                 16) cray-hdf5-parallel/1.14.3.7
+  7) hsi/default                     17) Core/25.03
+  8) lfs-wrapper/0.0.1               18) tmux/3.4
+  9) DefApps                         19) cmake/3.30.5
+ 10) craype/2.7.33                   20) openblas/0.3.28-omp
+
+ 
+

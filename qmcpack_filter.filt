@@ -1,0 +1,12 @@
+SCOREP_REGION_NAMES_BEGIN
+  INCLUDE *
+  EXCLUDE *Ohmms*
+  EXCLUDE boost*
+  EXCLUDE *OMP_*
+  EXCLUDE *omp_*
+  EXCLUDE MANGLED *omp_*
+  EXCLUDE *boost*
+  EXCLUDE find_coefs_1d_d
+  EXCLUDE solve_periodic_interp_1d_d
+  EXCLUDE *qmcplusplus*
+SCOREP_REGION_NAMES_END
